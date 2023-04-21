@@ -20,7 +20,7 @@ Please do not hit next!!! Rename your install location path to `N:\windat.v2\Des
 
 ![Screen Shot 2023-04-20 at 11 37 03 PM](https://user-images.githubusercontent.com/46871333/233535117-1eba3c7f-83e0-4728-bbbb-8c47255ef9e2.jpg)
 
-Now you can proceed with the regular setup (do not change any default settings the setup process provides you, just keep hitting next). 
+Now you can proceed with the regular setup (do not change any default settings the setup process provides you, just keep hitting next). After finishing the setup, git bash should be on your desktop for regular access!
 
 ## 2. Use Git Bash
 
