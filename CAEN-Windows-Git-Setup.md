@@ -42,3 +42,5 @@ Congratulations! You now have access to github on CAEN!
 
 If you have any questions about this tutorial or feel like it is missing a step here or there, please contact Mihir Kozarekar (mkozarek@umich.edu)!
 
+Also, quick tip: do `git config user.name "Full Name"` and `git config user.email "email@email.com` inside your mrover-electrical directory to setup your name and email associated with your github account that you want to push from.
+
