@@ -1,3 +1,3 @@
-[Home](https://github.com/umrover/mrover-electrical/wiki)
+[Home](Home)
 
 [CAEN Windows Git Setup]()
