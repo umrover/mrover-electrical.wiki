@@ -6,14 +6,11 @@ If you've recently joined, make sure you have access to the Google Drive and Sla
 
 If you notice any part of this wiki being out-of-date, conflicting with something else, or just unclear, please let a lead know or open an issue with the documentation label.
 
-***
 
-## Useful Links:
+## Useful Links
 
 [Altium Tutorial](TODO)
 [CAEN Git Workflow Setup](TODO)
 [Tech Talks](TODO)
-
-***
 
 Please reach out to your local electrical-sam Mihir Kozarekar (mkozarek@umich.edu) if you have any questions!
