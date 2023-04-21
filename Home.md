@@ -10,7 +10,7 @@ If you notice any part of this wiki being out-of-date, conflicting with somethin
 
 * [Altium Tutorial](TODO)
 * [EHW Starter Project](TODO)
-* [EHW 101] (TODO)
+* [EHW 101](TODO)
 * [CAEN Git Workflow Setup](TODO)
 * [Tech Talks](TODO)
 
