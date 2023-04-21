@@ -8,4 +8,4 @@
 
 ### Templates
 
-[1. PCB Readme.md Template](PCB-Readme.md-Template)
+[1. PCB Documentation Template](PCB-Readme.md-Template)
