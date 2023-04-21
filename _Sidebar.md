@@ -2,5 +2,5 @@
 
 ### Development Environment
 
-[CAEN Windows Git Setup](CAEN-Windows-Git-Setup)
-[Altium Download](Altium-Download-Tutorial)
+[1. CAEN Windows Git Setup](CAEN-Windows-Git-Setup)
+[2. Altium Download](Altium-Download-Tutorial)
