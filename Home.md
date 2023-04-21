@@ -14,4 +14,4 @@ If you notice any part of this wiki being out-of-date, conflicting with somethin
 * [CAEN Git Workflow Setup](TODO)
 * [Tech Talks](TODO)
 
-Please reach out to your local electrical-sam Mihir Kozarekar (mkozarek@umich.edu) if you have any questions!
+Please reach out to your friendly neighborhood electrical sam Mihir Kozarekar (mkozarek@umich.edu) if you have any questions!
