@@ -6,7 +6,7 @@ Welcome to the MRover Electrical wiki! This is the primary place for electrical 
 
 If you've recently joined, make sure you have access to the Google Drive and Slack (ask a lead if you don't).
 
-If you notice any part of this wiki being out-of-date, conflicting with something else, or just unclear, please let a lead know.
+If you notice any part of this wiki being out-of-date, conflicting with something else, or just unclear, please let a lead or Mihir Kozarekar (mkozarek@umich.edu) know.
 
 ## Useful Links
 
