@@ -30,3 +30,7 @@ PCB Software Developers: [Insert names here]
 ## Bill of Material
 
 [Insert bill of materials here]
+
+## Testing Results
+
+[Insert brief discussion of testing results/board outcome here]
