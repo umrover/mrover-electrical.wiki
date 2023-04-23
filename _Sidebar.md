@@ -9,6 +9,10 @@
 
 [2. Altium Download](Altium-Download-Tutorial)
 
+### Training
+
+[1. Altium Tutorial](Altium-Tutorial)
+
 ### Templates
 
 [1. PCB Documentation Template](PCB-Readme.md-Template)
