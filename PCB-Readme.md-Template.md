@@ -6,6 +6,8 @@ PCB Reviewers: [Insert names here]
 
 PCB Software Developers: [Insert names here]
 
+Mechanical Engineer: 
+
 ## Board Purpose 
 
 [Insert the functionality of the board here]
