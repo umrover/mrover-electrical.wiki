@@ -1,4 +1,4 @@
-## PCB Repository Name with link to repository (i.e. motherboard-23)
+## PCB Name
 
 PCB Developers: [Insert names here]
 
