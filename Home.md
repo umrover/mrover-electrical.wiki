@@ -12,7 +12,7 @@ If you notice any part of this wiki being out-of-date, conflicting with somethin
 
 * [Altium Tutorial](TODO)
 * [EHW Starter Project](TODO)
-* [EHW 101](TODO)
+* [EHW 101](EHW-101)
 * [CAEN Windows Git Setup](CAEN-Windows-Git-Setup)
 * [Tech Talks](TODO)
 
