@@ -10,7 +10,7 @@ If you notice any part of this wiki being out-of-date, conflicting with somethin
 
 ## Useful Links
 
-* [Altium Tutorial](TODO)
+* [Altium Tutorial](https://drive.google.com/drive/u/0/folders/1-Y3EfkLPzEjggstBVXEBEYbW-lBqZ9Uo)
 * [EHW Starter Project](TODO)
 * [EHW 101](https://drive.google.com/drive/u/0/folders/1-Y3EfkLPzEjggstBVXEBEYbW-lBqZ9Uo)
 * [CAEN Windows Git Setup](CAEN-Windows-Git-Setup)
