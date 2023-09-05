@@ -10,6 +10,7 @@ If you notice any part of this wiki being out-of-date, conflicting with somethin
 
 ## Useful Links
 
+* [Altium Setup Tutorial](https://github.com/umrover/mrover-electrical/wiki/Altium-Download-Tutorial)
 * [EHW Starter Project](https://drive.google.com/drive/u/0/folders/1-Y3EfkLPzEjggstBVXEBEYbW-lBqZ9Uo) **(Before starting this, please go through the altium setup)**
 * [EHW 101](https://drive.google.com/drive/u/0/folders/1-Y3EfkLPzEjggstBVXEBEYbW-lBqZ9Uo)
 * [CAEN Windows Git Setup](CAEN-Windows-Git-Setup)
